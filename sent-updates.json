@@ -1,4 +1,55 @@
 {
-  "version": 1,
-  "notices": {}
+  "notices": {
+    "kakao:PN001-4465": {
+      "deliveries": {
+        "1583006932627890176": {
+          "hash": "346e4e4705abd481c3e00b59e12c3997cec1626dfc4ab56cd826ebae4df693ab",
+          "message_id": "1583010707488907319"
+        }
+      },
+      "ref": {
+        "id": "PN001-4465",
+        "menu": "PN001",
+        "platform": "kakao",
+        "published": "2026-12-14T00:00:00+09:00",
+        "title": "[완료/추가] 12월 16일(수) 정기점검 안내 (09:00 ~ 12:30)",
+        "url": "https://bbs-pubg.kakaogames.com/gaia/do/pubg/update/read?articleId=4465&bbsId=PN001&objCate1=201"
+      },
+      "schedule": {
+        "actual": "2026-12-16T12:30:00+09:00",
+        "done": true,
+        "end": "2026-12-16T12:30:00+09:00",
+        "material": "725240657087998954144ea9d7e4e6509d4def1c9768ac8f15c4f081c6e70711",
+        "original_end": "2026-12-16T12:30:00+09:00",
+        "revision": null,
+        "start": "2026-12-16T09:00:00+09:00"
+      }
+    },
+    "steam:6324877": {
+      "deliveries": {
+        "1583006762288549970": {
+          "hash": "44194700f9aaa6442e1b5eda14c1a3e13016ab2174d919ba793c0fa6502e9159",
+          "message_id": "1583010706985320551"
+        }
+      },
+      "ref": {
+        "id": "6324877",
+        "menu": "6",
+        "platform": "steam",
+        "published": "2026-12-14T12:51:51.423000+09:00",
+        "title": "[점검] 12/16(수) 09:00~13:00 라이브 서버 점검 안내🛠️(완료, 추가 안내)",
+        "url": "https://cafe.naver.com/playbattlegrounds/6324877"
+      },
+      "schedule": {
+        "actual": "2026-12-16T12:30:00+09:00",
+        "done": true,
+        "end": "2026-12-16T13:00:00+09:00",
+        "material": "9f1f2489fef7c74d838c8f82498c9e612fadfc92b6ce4fee31538861474962af",
+        "original_end": "2026-12-16T13:00:00+09:00",
+        "revision": null,
+        "start": "2026-12-16T09:00:00+09:00"
+      }
+    }
+  },
+  "version": 1
 }
